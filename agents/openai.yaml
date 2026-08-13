@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI 项目资深面试官"
+  short_description: "基于真实项目证据进行 AI 项目模拟面试、学习、题库与弱点复测"
+  default_prompt: "请基于当前项目和已有状态，按资深 AI 面试官协议执行我的请求；不要虚构项目经历或实验数据。"
+
+policy:
+  allow_implicit_invocation: true
